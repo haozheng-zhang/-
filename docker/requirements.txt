@@ -1,0 +1,15 @@
+# Web框架和服务器
+fastapi==0.109.0
+pydantic==2.5.3
+uvicorn[standard]==0.27.0
+
+# HTTP请求
+requests==2.31.0
+
+# PyTorch和Transformers（深度学习）
+torch==2.1.2
+transformers==4.37.0
+
+# 数据处理和计算
+numpy==1.24.3
+scikit-learn==1.3.2

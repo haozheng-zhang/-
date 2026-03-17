@@ -1,0 +1,9 @@
+# 这个.dockerignore文件用于docker/目录的构建
+# 由于构建上下文已经是docker/目录，不会包含父目录的大文件
+
+# 通用排除
+*.pyc
+__pycache__
+.git
+.gitignore
+*.md
