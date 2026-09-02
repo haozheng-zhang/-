@@ -13,7 +13,7 @@ logger = logging.getLogger(__name__)
 
 
 RAG_API_URL = "http://127.0.0.1:8000/retrieve"
-DEEPSEEK_API_KEY = "sk-5200045ee71f4a188355514275d35d9e"
+DEEPSEEK_API_KEY = "sk-"
 DEEPSEEK_API_URL = "https://api.deepseek.com/v1/chat/completions"
 
 app = FastAPI(title="通义灵眸无鉴权适配中间层 - OpenAI兼容")
